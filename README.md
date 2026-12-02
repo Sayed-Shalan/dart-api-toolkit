@@ -1,5 +1,7 @@
 # dart-api-toolkit
 
+[![CI](https://github.com/Sayed-Shalan/dart-api-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/Sayed-Shalan/dart-api-toolkit/actions/workflows/ci.yml)
+
 A small Dart library for one HTTP call at a time. It maps the outcomes that usually get string-matched — timeout, cancellation, transport failure, non-2xx, and decode errors — into a sealed result. It is not a Dio or `package:http` wrapper. The only I/O implementation uses `dart:io`.
 
 Package name: `api_toolkit`. Version 0.1.0 is prepared and is not published to pub.dev.
